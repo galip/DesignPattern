@@ -1,4 +1,6 @@
 package io.github.galip.behavioral.observer;
 
-public interface ReleaseListener {
+// OBSERVER (interface): implemented by anyone interested in new releases
+interface ReleaseListener {
+    void onRelease(String version);
 }

@@ -1,4 +1,10 @@
 package io.github.galip.behavioral.observer;
 
-public class BackendTeamNotifier {
+// CONCRETE OBSERVER: notifies the backend team
+public class BackendTeamNotifier implements ReleaseListener {
+
+    @Override
+    public void onRelease(String version) {
+        System.out.println("[Backend] version is " + version);
+    }
 }
