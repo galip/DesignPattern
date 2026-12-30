@@ -1,4 +1,4 @@
-package builder;
+package io.github.galip.creational.builder;
 
 public class BuilderFacetsDemo {
 	public static void main(String args[]) {

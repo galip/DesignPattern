@@ -1,4 +1,4 @@
-package singleton;
+package io.github.galip.creational.singleton;
 
 import java.util.ArrayList;
 import java.util.List;

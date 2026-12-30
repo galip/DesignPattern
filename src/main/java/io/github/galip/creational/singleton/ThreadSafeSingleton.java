@@ -1,4 +1,4 @@
-package singleton;
+package io.github.galip.creational.singleton;
 
 public class ThreadSafeSingleton {
 	

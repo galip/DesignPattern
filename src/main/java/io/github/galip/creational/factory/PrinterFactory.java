@@ -1,4 +1,4 @@
-package factory;
+package io.github.galip.creational.factory;
 
 public abstract class PrinterFactory {
 	public Printer print() {

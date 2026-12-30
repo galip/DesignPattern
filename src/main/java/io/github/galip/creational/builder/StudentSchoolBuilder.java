@@ -1,4 +1,4 @@
-package builder;
+package io.github.galip.creational.builder;
 
 public class StudentSchoolBuilder  extends StudentBuilder {
 	
